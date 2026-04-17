@@ -21,3 +21,5 @@ Pythonスクリプトを、ドラッグ＆ドロップだけで簡単にEXE化�
 - **依存ライブラリ**:
 ```bash
 pip install customtkinter tkinterdnd2
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/patalabo)
