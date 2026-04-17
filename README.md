@@ -18,7 +18,7 @@ Pythonスクリプトを、ドラッグ＆ドロップだけで簡単にEXE化�
 
 - **OS**: Windows 10 / 11 (推奨)
 - **Python**: 3.10 以上
-- **依存ライブラリ**:
+- **依存ライブラリ**:customtkinter tkinterdnd2
 ```bash
 pip install customtkinter tkinterdnd2
 ```
